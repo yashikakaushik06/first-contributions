@@ -36,6 +36,7 @@
 - [Omar Emara](https://github.com/omarf2000)
 - [Benja] - Hello!
 - [Darion]
+- [Yashika Kaushik] -(https://github.com/yashikakaushik06)
 - [Suhaib] - (https://github.com/Suhaib536)
 - [Bhavana]
 - [stijee] - This is my first github commit. 
